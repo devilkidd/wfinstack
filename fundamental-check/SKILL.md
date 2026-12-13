@@ -1,6 +1,6 @@
 ---
 name: fundamental-check
-description: 用于指定 A 股候选股的基本面优选、成长性打分、盈利加速与毛利率趋势比较（A-share fundamental-check / fundamental ranking）。按近三季数据评 A/B/C/D 级并排序。买前排雷、技术择时、普通研报和全市场选股不触发。
+description: 用于指定 A 股候选股的基本面优选、成长性打分、盈利加速与毛利率趋势比较（A-share fundamental-check / fundamental ranking）。按近三季数据评 A/B/C/D 级并排序。买前排雷、技术择时、普通研报和全市场选股不触发。 ｜ wfinstack
 ---
 
 # A 股波段候选股基本面优选

@@ -1,6 +1,6 @@
 ---
 name: pre-check
-description: 用于指定 A 股的买前排雷、开仓前体检、红线核查（A-share pre-check / pre-trade risk screening）。查财报窗口、业绩变脸、解禁减持、信用司法与单季断崖风险。基本面优选、成长性打分、普通研报和技术分析不触发。
+description: 用于指定 A 股的买前排雷、开仓前体检、红线核查（A-share pre-check / pre-trade risk screening）。查财报窗口、业绩变脸、解禁减持、信用司法与单季断崖风险。基本面优选、成长性打分、普通研报和技术分析不触发。 ｜ wfinstack
 ---
 
 # A 股买前红线排雷
